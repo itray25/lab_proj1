@@ -1,0 +1,114 @@
+{
+  "schema_version": "s5_dataset_statistics_v1",
+  "elapsed_sec": 38.1,
+  "n_unique_tasks": 420,
+  "n_unique_states": 1020,
+  "n_state_action_rows": 3639,
+  "total_independent_worker_samples": 4119,
+  "by_stage": {
+    "initial_c0": 420,
+    "mid_post_decompose": 204,
+    "mid_post_fork": 198,
+    "mid_post_v1repair": 180,
+    "mid_post_merge": 18
+  },
+  "state_differentiation": {
+    "all_pass": 540,
+    "differentiated": 158,
+    "all_fail": 322
+  },
+  "mid_E_vs_M_by_subdomain_post_reval": {
+    "code_gen": {
+      "E_gt_M": 7,
+      "M_gt_E": 10,
+      "Tie_P": 31,
+      "Tie_F": 22
+    },
+    "code_repair": {
+      "E_gt_M": 2,
+      "M_gt_E": 1,
+      "Tie_P": 57,
+      "Tie_F": 10
+    },
+    "logic_csp": {
+      "E_gt_M": 11,
+      "M_gt_E": 0,
+      "Tie_P": 36,
+      "Tie_F": 23
+    },
+    "math": {
+      "E_gt_M": 8,
+      "M_gt_E": 2,
+      "Tie_P": 26,
+      "Tie_F": 34
+    },
+    "num_composition": {
+      "E_gt_M": 2,
+      "M_gt_E": 0,
+      "Tie_P": 45,
+      "Tie_F": 23
+    },
+    "qa_multihop": {
+      "E_gt_M": 6,
+      "M_gt_E": 0,
+      "Tie_P": 33,
+      "Tie_F": 31
+    }
+  },
+  "d_gen": {
+    "total": 932,
+    "train": 855,
+    "internal_val": 77,
+    "by_op": {
+      "Commit": 573,
+      "Escalate": 206,
+      "Merge": 59,
+      "Decompose": 50,
+      "Fork": 44
+    }
+  },
+  "d_value": {
+    "total": 3639,
+    "train": 3372,
+    "internal_val": 267,
+    "by_tier": {
+      "B": 2046,
+      "C": 1353,
+      "A_reliable": 194,
+      "A_uncertain": 46
+    }
+  },
+  "d_pref": {
+    "total": 223,
+    "train": 198,
+    "internal_val": 25,
+    "by_tier": {
+      "B": 163,
+      "A_reliable": 41,
+      "A_uncertain": 19
+    },
+    "by_pair_type": {
+      "Escalate_param_variant": 56,
+      "Escalate_vs_Fork": 73,
+      "Escalate_vs_Merge_mid_1step": 49,
+      "Fork_vs_Escalate": 45
+    }
+  },
+  "hist34_orig_28_6_revalidation": {
+    "n_hist_orig_diff_revalidated": 34,
+    "orig_E_gt_M_n": 28,
+    "orig_M_gt_E_n": 6,
+    "orig_E_gt_M_verdicts": {
+      "weak_retained_1of3": 7,
+      "reliable_retained_ge_2of3": 21
+    },
+    "orig_M_gt_E_verdicts": {
+      "weak_retained_1of3": 1,
+      "reliable_retained_ge_2of3": 5
+    },
+    "overall_retention_any_same_sign": 1.0,
+    "overall_reliable_retention_ge_2of3": 0.7647,
+    "overall_reversed_rate": 0.0,
+    "overall_collapsed_to_tie_rate": 0.0
+  }
+}

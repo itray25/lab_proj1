@@ -1,0 +1,2342 @@
+{
+  "schema_version": "s5_historical_preference_revalidation_v1",
+  "n_blockC_states": 120,
+  "independent_sampling_verified": true,
+  "sampling_note": "Block C used distinct sample_offsets (301, 302) -> distinct compute_cache_key hashes; zero cache hits masquerading as independent repeats.",
+  "mean_repeat_agreement_with_draw1": 0.8604,
+  "hist34_orig_28_6_revalidation": {
+    "n_hist_orig_diff_revalidated": 34,
+    "orig_E_gt_M_n": 28,
+    "orig_M_gt_E_n": 6,
+    "orig_E_gt_M_verdicts": {
+      "weak_retained_1of3": 7,
+      "reliable_retained_ge_2of3": 21
+    },
+    "orig_M_gt_E_verdicts": {
+      "weak_retained_1of3": 1,
+      "reliable_retained_ge_2of3": 5
+    },
+    "overall_retention_any_same_sign": 1.0,
+    "overall_reliable_retention_ge_2of3": 0.7647,
+    "overall_reversed_rate": 0.0,
+    "overall_collapsed_to_tie_rate": 0.0
+  },
+  "all_blockC_E_vs_M_by_orig_dir": {
+    "orig_E_gt_M": {
+      "weak_retained_1of3": 8,
+      "reliable_retained_ge_2of3": 27,
+      "collapsed_to_tie_uncertain": 1
+    },
+    "orig_M_gt_E": {
+      "weak_retained_1of3": 2,
+      "reliable_retained_ge_2of3": 6
+    },
+    "orig_tie": {
+      "remained_tie": 50,
+      "tie_became_M_gt_E": 5,
+      "tie_became_E_gt_M": 1
+    }
+  },
+  "per_state_records": [
+    {
+      "state_id": "db_py_3922_move-zeroes__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_repair",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.3333,
+      "new_qM": 0.0,
+      "new_dq": 0.3333,
+      "verdict": "weak_retained_1of3"
+    },
+    {
+      "state_id": "db_py_2864_maximize-number-of-nice-divisors__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_repair",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.0,
+      "new_dq": 1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "omni_1783__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "math",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        1,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.3333,
+      "new_dq": 0.6667,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lcb_3196__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.0,
+      "new_dq": 1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lgp-test-6x3-16__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "logic_csp",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.0,
+      "new_dq": 1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lcb_3196__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 1,
+      "orig_dq": -1,
+      "E_passes_n3": [
+        0,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "new_qE": 0.6667,
+      "new_qM": 1.0,
+      "new_dq": -0.3333,
+      "verdict": "weak_retained_1of3"
+    },
+    {
+      "state_id": "lcb_abc360_e__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.0,
+      "new_dq": 1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lcb_abc360_e__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.0,
+      "new_dq": 1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lgp-test-6x4-10__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "logic_csp",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        0,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.6667,
+      "new_qM": 0.0,
+      "new_dq": 0.6667,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "db_py_2858_find-the-string-with-lcp__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_repair",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 1,
+      "orig_dq": -1,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "new_qE": 0.0,
+      "new_qM": 1.0,
+      "new_dq": -1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lcb_3690__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 1,
+      "orig_dq": -1,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "new_qE": 0.0,
+      "new_qM": 1.0,
+      "new_dq": -1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lcb_arc191_c__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        0,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.6667,
+      "new_qM": 0.0,
+      "new_dq": 0.6667,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "omni_1783__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "math",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        1,
+        1
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.6667,
+      "new_dq": 0.3333,
+      "verdict": "weak_retained_1of3"
+    },
+    {
+      "state_id": "drop_adb99f91-b5c1-46d5-894b-7dc8acbdd581__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "num_composition",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.0,
+      "new_dq": 1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lgp-test-6x3-16__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "logic_csp",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.6667,
+      "new_qM": 0.0,
+      "new_dq": 0.6667,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "omni_1844__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "math",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        1
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.3333,
+      "new_dq": 0.6667,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lcb_3603__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        1,
+        1
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.6667,
+      "new_dq": 0.3333,
+      "verdict": "weak_retained_1of3"
+    },
+    {
+      "state_id": "4hop1__42151_35341_71250_135051__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "qa_multihop",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        1,
+        1
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.6667,
+      "new_dq": 0.3333,
+      "verdict": "weak_retained_1of3"
+    },
+    {
+      "state_id": "lgp-test-6x4-10__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "logic_csp",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.3333,
+      "new_qM": 0.0,
+      "new_dq": 0.3333,
+      "verdict": "weak_retained_1of3"
+    },
+    {
+      "state_id": "omni_689__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "math",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.0,
+      "new_dq": 1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lcb_3777__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 1,
+      "orig_dq": -1,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "new_qE": 0.0,
+      "new_qM": 1.0,
+      "new_dq": -1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lcb_3777__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        1,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.3333,
+      "new_dq": 0.6667,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "omni_3232__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "math",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        1
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.3333,
+      "new_dq": 0.6667,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "4hop1__524030_829000_51791_63911__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "qa_multihop",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        1,
+        1
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.6667,
+      "new_dq": 0.3333,
+      "verdict": "weak_retained_1of3"
+    },
+    {
+      "state_id": "4hop3__853503_419859_22784_86234__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "qa_multihop",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.6667,
+      "new_qM": 0.0,
+      "new_dq": 0.6667,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "omni_662__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "math",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        1,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.3333,
+      "new_dq": 0.6667,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "4hop3__853503_419859_22784_86234__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "qa_multihop",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.0,
+      "new_dq": 1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "4hop1__13225_22372_375457_49140__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "qa_multihop",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.0,
+      "new_dq": 1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lgp-test-6x4-16__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "logic_csp",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.0,
+      "new_dq": 1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lgp-test-6x4-16__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "logic_csp",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.0,
+      "new_dq": 1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "omni_3232__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "math",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        1,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.3333,
+      "new_dq": 0.6667,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "omni_861__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "math",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.3333,
+      "new_qM": 0.0,
+      "new_dq": 0.3333,
+      "verdict": "weak_retained_1of3"
+    },
+    {
+      "state_id": "omni_4228__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "math",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 1,
+      "orig_dq": -1,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "new_qE": 0.0,
+      "new_qM": 1.0,
+      "new_dq": -1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lcb_arc191_c__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_3603__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_arc196_d__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_arc196_d__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_arc192_d__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_abc397_f__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_arc192_d__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_3717__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_3717__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_abc374_f__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_abc374_f__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_abc397_f__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_abc391_f__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        1
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.3333,
+      "new_dq": -0.3333,
+      "verdict": "tie_became_M_gt_E"
+    },
+    {
+      "state_id": "drop_5a5cb20c-a9d3-40f0-b258-db173afb2157__mid_post_merge",
+      "source_group": "new_mid",
+      "subdomain": "num_composition",
+      "stage": "mid_post_merge",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.0,
+      "new_dq": 1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lcb_abc391_f__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        1,
+        1
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.6667,
+      "new_dq": -0.6667,
+      "verdict": "tie_became_M_gt_E"
+    },
+    {
+      "state_id": "lcb_abc364_f__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_abc370_g__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_abc370_g__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_abc398_g__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_abc398_g__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_3781__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        1
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.3333,
+      "new_dq": -0.3333,
+      "verdict": "tie_became_M_gt_E"
+    },
+    {
+      "state_id": "lcb_3781__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lgp-test-6x5-36__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "logic_csp",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lgp-test-6x5-36__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "logic_csp",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lgp-test-6x6-9__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "logic_csp",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_abc363_e__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 1,
+      "orig_dq": -1,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        1,
+        0,
+        1
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.6667,
+      "new_dq": -0.6667,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "4hop1__130341_85073_830682_68600__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "qa_multihop",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lgp-test-6x6-9__s1_post_decompose",
+      "source_group": "hist",
+      "subdomain": "logic_csp",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_abc318_e__mid_post_fork",
+      "source_group": "new_mid",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        1,
+        1
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.6667,
+      "new_dq": 0.3333,
+      "verdict": "weak_retained_1of3"
+    },
+    {
+      "state_id": "4hop1__337568_570923_833580_61459__mid_post_merge",
+      "source_group": "new_mid",
+      "subdomain": "qa_multihop",
+      "stage": "mid_post_merge",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "4hop1__438258_730573_475503_32631__mid_post_merge",
+      "source_group": "new_mid",
+      "subdomain": "qa_multihop",
+      "stage": "mid_post_merge",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.6667,
+      "new_qM": 0.0,
+      "new_dq": 0.6667,
+      "verdict": "tie_became_E_gt_M"
+    },
+    {
+      "state_id": "4hop1__155787_497059_46089_86373__mid_post_fork",
+      "source_group": "new_mid",
+      "subdomain": "qa_multihop",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 1,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "new_qE": 1.0,
+      "new_qM": 1.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "4hop1__38130_8966_31714_69700__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "qa_multihop",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "4hop1__450185_102686_92027_671797__mid_post_fork",
+      "source_group": "new_mid",
+      "subdomain": "qa_multihop",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_abc336_c__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 1,
+      "orig_dq": -1,
+      "E_passes_n3": [
+        0,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "new_qE": 0.6667,
+      "new_qM": 1.0,
+      "new_dq": -0.3333,
+      "verdict": "weak_retained_1of3"
+    },
+    {
+      "state_id": "4hop1__388375_185356_328647_21625__mid_post_fork",
+      "source_group": "new_mid",
+      "subdomain": "qa_multihop",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 1,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "new_qE": 1.0,
+      "new_qM": 1.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lgp-test-5x3-12__mid_post_fork",
+      "source_group": "new_mid",
+      "subdomain": "logic_csp",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.0,
+      "new_dq": 1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "4hop1__446791_100761_1955_73755__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "qa_multihop",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lgp-test-5x6-29__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "logic_csp",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.6667,
+      "new_qM": 0.0,
+      "new_dq": 0.6667,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "4hop1__63605_58494_56750_44492__mid_post_merge",
+      "source_group": "new_mid",
+      "subdomain": "qa_multihop",
+      "stage": "mid_post_merge",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "db_py_2886_binary-tree-inorder-traversal__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "code_repair",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lgp-test-4x6-13__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "logic_csp",
+      "stage": "mid_post_decompose",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        1,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.3333,
+      "new_dq": 0.6667,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "db_py_2857_merge-k-sorted-lists__mid_post_fork",
+      "source_group": "new_mid",
+      "subdomain": "code_repair",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "drop_06d52b84-a158-458e-8160-9d367840da5e__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "num_composition",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "drop_0b94e3a4-3bd4-4e1f-926e-77645e7c6c77__mid_post_fork",
+      "source_group": "new_mid",
+      "subdomain": "num_composition",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "drop_14213da5-f1ac-46dd-a3bc-9bf635b7879c__mid_post_merge",
+      "source_group": "new_mid",
+      "subdomain": "num_composition",
+      "stage": "mid_post_merge",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lgp-test-6x3-4__mid_post_merge",
+      "source_group": "new_mid",
+      "subdomain": "logic_csp",
+      "stage": "mid_post_merge",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.0,
+      "new_dq": 1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "db_py_2878_reverse-nodes-in-k-group__mid_post_merge",
+      "source_group": "new_mid",
+      "subdomain": "code_repair",
+      "stage": "mid_post_merge",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "drop_4449c2f8-9f28-47b6-ad42-5566a64d0e9d__mid_post_fork",
+      "source_group": "new_mid",
+      "subdomain": "num_composition",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 1,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "new_qE": 1.0,
+      "new_qM": 1.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "drop_2452f92c-4460-478f-8ac0-5558a0db9bfb__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "num_composition",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "db_py_2894_find-positive-integer-solution-for-a-given-equation__mid_post_fork",
+      "source_group": "new_mid",
+      "subdomain": "code_repair",
+      "stage": "mid_post_fork",
+      "orig_E": 1,
+      "orig_M": 1,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "new_qE": 1.0,
+      "new_qM": 1.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "db_py_3102_construct-quad-tree__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "code_repair",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "drop_5eb6c53f-5a0c-4cff-b3f5-2af9cc5e17c2__mid_post_fork",
+      "source_group": "new_mid",
+      "subdomain": "num_composition",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "drop_660dbdb9-0064-4513-b3c8-f64f46a5bb90__mid_post_merge",
+      "source_group": "new_mid",
+      "subdomain": "num_composition",
+      "stage": "mid_post_merge",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "drop_5d12cd1d-8b74-4ce1-ab3d-b1eca1a0a824__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "num_composition",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lgp-test-5x3-2__mid_post_merge",
+      "source_group": "new_mid",
+      "subdomain": "logic_csp",
+      "stage": "mid_post_merge",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 1.0,
+      "new_qM": 0.0,
+      "new_dq": 1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "drop_7939f4a5-9e4e-4d3c-8f6f-51deb26d5471__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "num_composition",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "db_py_2906_find-bottom-left-tree-value__mid_post_merge",
+      "source_group": "new_mid",
+      "subdomain": "code_repair",
+      "stage": "mid_post_merge",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "4hop1__708978_84360_334118_85185__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "qa_multihop",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "db_py_3453_construct-the-longest-new-string__mid_post_merge",
+      "source_group": "new_mid",
+      "subdomain": "code_repair",
+      "stage": "mid_post_merge",
+      "orig_E": 1,
+      "orig_M": 1,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "M_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "new_qE": 1.0,
+      "new_qM": 1.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "db_py_2848_smallest-string-starting-from-leaf__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "code_repair",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "omni_3626__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "math",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 1,
+      "orig_dq": -1,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        1,
+        1,
+        1
+      ],
+      "new_qE": 0.0,
+      "new_qM": 1.0,
+      "new_dq": -1.0,
+      "verdict": "reliable_retained_ge_2of3"
+    },
+    {
+      "state_id": "lcb_abc364_f__s1_post_fork",
+      "source_group": "hist",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "db_py_3123_maximum-depth-of-n-ary-tree__mid_post_fork",
+      "source_group": "new_mid",
+      "subdomain": "code_repair",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.0,
+      "new_dq": 0.0,
+      "verdict": "remained_tie"
+    },
+    {
+      "state_id": "lcb_3414__mid_post_fork",
+      "source_group": "new_mid",
+      "subdomain": "code_gen",
+      "stage": "mid_post_fork",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        0,
+        1
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.3333,
+      "new_dq": -0.3333,
+      "verdict": "tie_became_M_gt_E"
+    },
+    {
+      "state_id": "lcb_abc323_d__mid_post_merge",
+      "source_group": "new_mid",
+      "subdomain": "code_gen",
+      "stage": "mid_post_merge",
+      "orig_E": 1,
+      "orig_M": 0,
+      "orig_dq": 1,
+      "E_passes_n3": [
+        1,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        1,
+        0
+      ],
+      "new_qE": 0.3333,
+      "new_qM": 0.3333,
+      "new_dq": 0.0,
+      "verdict": "collapsed_to_tie_uncertain"
+    },
+    {
+      "state_id": "lcb_3364__mid_post_decompose",
+      "source_group": "new_mid",
+      "subdomain": "code_gen",
+      "stage": "mid_post_decompose",
+      "orig_E": 0,
+      "orig_M": 0,
+      "orig_dq": 0,
+      "E_passes_n3": [
+        0,
+        0,
+        0
+      ],
+      "M_passes_n3": [
+        0,
+        1,
+        0
+      ],
+      "new_qE": 0.0,
+      "new_qM": 0.3333,
+      "new_dq": -0.3333,
+      "verdict": "tie_became_M_gt_E"
+    }
+  ]
+}

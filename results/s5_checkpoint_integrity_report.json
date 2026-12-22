@@ -1,0 +1,248 @@
+{
+  "schema_version": "s5_checkpoint_integrity_v2_three_axis",
+  "kbit_preparation_dtype_audit": {
+    "before_prepare_model_for_kbit_training": {
+      "4bit_quantized_linear": {
+        "torch.uint8": 196
+      },
+      "embed_tokens": {
+        "torch.float16": 1
+      },
+      "norm_layers": {
+        "torch.float16": 113
+      }
+    },
+    "after_prepare_model_for_kbit_training": {
+      "4bit_quantized_linear": {
+        "torch.uint8": 196
+      },
+      "embed_tokens": {
+        "torch.float32": 1
+      },
+      "norm_layers": {
+        "torch.float32": 113
+      }
+    }
+  },
+  "unified_inference_precision_protocol": {
+    "protocol": "BitsAndBytesConfig(load_in_4bit=True, nf4, double_quant=True, bfloat16) + PeftModel.from_pretrained (NO prepare_model_for_kbit_training)",
+    "consistent_across_S4_RL_S5_F5_F6": true
+  },
+  "all_weight_integrity_passed": true,
+  "all_same_precision_exact_zero": true,
+  "all_cross_precision_behaviorally_consistent": true,
+  "models": {
+    "S5_A_expanded_sft": {
+      "weight_integrity": {
+        "n_disk_lora_tensors": 392,
+        "n_loaded_lora_tensors": 392,
+        "missing_keys_in_loaded": 0,
+        "extra_keys_in_loaded": 0,
+        "shape_mismatches": 0,
+        "nan_or_inf_tensors": 0,
+        "disk_vs_loaded_max_abs_diff": 0.0,
+        "adapter_l2_norm": 32.61259,
+        "l2_dist_from_frozen_S4": 3.7264,
+        "active_adapters": [
+          "default"
+        ],
+        "weight_integrity_passed": true,
+        "loaded_bf16_module_dtypes": {
+          "4bit_quantized_linear": {
+            "torch.uint8": 196
+          },
+          "embed_tokens": {
+            "torch.float16": 1
+          },
+          "lora_params": {
+            "torch.float32": 392
+          },
+          "norm_layers": {
+            "torch.float16": 113
+          }
+        },
+        "aux_value_head": null
+      },
+      "same_precision_numerical_consistency": {
+        "full_vocab_logits_max_abs_diff": 0.0,
+        "six_op_prob_max_abs_diff": 0.0,
+        "passed_exact_zero": true,
+        "pre_release_in_memory_note": "Training process already freed in-memory objects before F4b ran; pre-release first-64 logit diff against bf16 reload recorded during F4 was 0.242311, fully accounted for by kbit fp32-norm/lm_head vs bf16-norm/lm_head precision."
+      },
+      "cross_precision_behavioral_consistency": {
+        "kbit_fp32_vs_infer_bf16_full_vocab_logit_max_diff": 0.442579,
+        "kbit_fp32_vs_infer_bf16_six_op_prob_max_diff": 0.016546,
+        "kbit_fp32_vs_infer_bf16_full_action_arg_prob_max_diff": 0.012335,
+        "kbit_fp32_vs_infer_bf16_greedy_json_exact_match": "8/8",
+        "behavioral_consistent": true
+      }
+    },
+    "S5_B_gen_pref": {
+      "weight_integrity": {
+        "n_disk_lora_tensors": 392,
+        "n_loaded_lora_tensors": 392,
+        "missing_keys_in_loaded": 0,
+        "extra_keys_in_loaded": 0,
+        "shape_mismatches": 0,
+        "nan_or_inf_tensors": 0,
+        "disk_vs_loaded_max_abs_diff": 0.0,
+        "adapter_l2_norm": 32.59828,
+        "l2_dist_from_frozen_S4": 4.08232,
+        "active_adapters": [
+          "default"
+        ],
+        "weight_integrity_passed": true,
+        "loaded_bf16_module_dtypes": {
+          "4bit_quantized_linear": {
+            "torch.uint8": 196
+          },
+          "embed_tokens": {
+            "torch.float16": 1
+          },
+          "lora_params": {
+            "torch.float32": 392
+          },
+          "norm_layers": {
+            "torch.float16": 113
+          }
+        },
+        "aux_value_head": null
+      },
+      "same_precision_numerical_consistency": {
+        "full_vocab_logits_max_abs_diff": 0.0,
+        "six_op_prob_max_abs_diff": 0.0,
+        "passed_exact_zero": true,
+        "pre_release_in_memory_note": "Training process already freed in-memory objects before F4b ran; pre-release first-64 logit diff against bf16 reload recorded during F4 was 0.2003, fully accounted for by kbit fp32-norm/lm_head vs bf16-norm/lm_head precision."
+      },
+      "cross_precision_behavioral_consistency": {
+        "kbit_fp32_vs_infer_bf16_full_vocab_logit_max_diff": 0.359767,
+        "kbit_fp32_vs_infer_bf16_six_op_prob_max_diff": 0.005209,
+        "kbit_fp32_vs_infer_bf16_full_action_arg_prob_max_diff": 0.00664,
+        "kbit_fp32_vs_infer_bf16_greedy_json_exact_match": "8/8",
+        "behavioral_consistent": true
+      }
+    },
+    "S5_C_gen_value": {
+      "weight_integrity": {
+        "n_disk_lora_tensors": 392,
+        "n_loaded_lora_tensors": 392,
+        "missing_keys_in_loaded": 0,
+        "extra_keys_in_loaded": 0,
+        "shape_mismatches": 0,
+        "nan_or_inf_tensors": 0,
+        "disk_vs_loaded_max_abs_diff": 0.0,
+        "adapter_l2_norm": 32.65637,
+        "l2_dist_from_frozen_S4": 4.39199,
+        "active_adapters": [
+          "default"
+        ],
+        "weight_integrity_passed": true,
+        "loaded_bf16_module_dtypes": {
+          "4bit_quantized_linear": {
+            "torch.uint8": 196
+          },
+          "embed_tokens": {
+            "torch.float16": 1
+          },
+          "lora_params": {
+            "torch.float32": 392
+          },
+          "norm_layers": {
+            "torch.float16": 113
+          }
+        },
+        "aux_value_head": {
+          "file_exists_separately_from_peft": true,
+          "keys": [
+            "bias",
+            "weight"
+          ],
+          "weight_shape": [
+            7,
+            1024
+          ],
+          "weight_dtype": "torch.float32",
+          "weight_l2_norm": 1.5228,
+          "received_nonzero_grad_during_train": true,
+          "same_precision_q_max_diff": 0.0,
+          "cross_precision_q_max_diff": 0.006925,
+          "value_head_integrity_passed": true
+        }
+      },
+      "same_precision_numerical_consistency": {
+        "full_vocab_logits_max_abs_diff": 0.0,
+        "six_op_prob_max_abs_diff": 0.0,
+        "passed_exact_zero": true,
+        "pre_release_in_memory_note": "Training process already freed in-memory objects before F4b ran; pre-release first-64 logit diff against bf16 reload recorded during F4 was 0.086967, fully accounted for by kbit fp32-norm/lm_head vs bf16-norm/lm_head precision."
+      },
+      "cross_precision_behavioral_consistency": {
+        "kbit_fp32_vs_infer_bf16_full_vocab_logit_max_diff": 0.206649,
+        "kbit_fp32_vs_infer_bf16_six_op_prob_max_diff": 0.010864,
+        "kbit_fp32_vs_infer_bf16_full_action_arg_prob_max_diff": 0.016423,
+        "kbit_fp32_vs_infer_bf16_greedy_json_exact_match": "8/8",
+        "behavioral_consistent": true
+      }
+    },
+    "S5_D_joint_gen_val_pref": {
+      "weight_integrity": {
+        "n_disk_lora_tensors": 392,
+        "n_loaded_lora_tensors": 392,
+        "missing_keys_in_loaded": 0,
+        "extra_keys_in_loaded": 0,
+        "shape_mismatches": 0,
+        "nan_or_inf_tensors": 0,
+        "disk_vs_loaded_max_abs_diff": 0.0,
+        "adapter_l2_norm": 32.63056,
+        "l2_dist_from_frozen_S4": 4.45787,
+        "active_adapters": [
+          "default"
+        ],
+        "weight_integrity_passed": true,
+        "loaded_bf16_module_dtypes": {
+          "4bit_quantized_linear": {
+            "torch.uint8": 196
+          },
+          "embed_tokens": {
+            "torch.float16": 1
+          },
+          "lora_params": {
+            "torch.float32": 392
+          },
+          "norm_layers": {
+            "torch.float16": 113
+          }
+        },
+        "aux_value_head": {
+          "file_exists_separately_from_peft": true,
+          "keys": [
+            "bias",
+            "weight"
+          ],
+          "weight_shape": [
+            7,
+            1024
+          ],
+          "weight_dtype": "torch.float32",
+          "weight_l2_norm": 1.52342,
+          "received_nonzero_grad_during_train": true,
+          "same_precision_q_max_diff": 0.0,
+          "cross_precision_q_max_diff": 0.011402,
+          "value_head_integrity_passed": true
+        }
+      },
+      "same_precision_numerical_consistency": {
+        "full_vocab_logits_max_abs_diff": 0.0,
+        "six_op_prob_max_abs_diff": 0.0,
+        "passed_exact_zero": true,
+        "pre_release_in_memory_note": "Training process already freed in-memory objects before F4b ran; pre-release first-64 logit diff against bf16 reload recorded during F4 was 0.172544, fully accounted for by kbit fp32-norm/lm_head vs bf16-norm/lm_head precision."
+      },
+      "cross_precision_behavioral_consistency": {
+        "kbit_fp32_vs_infer_bf16_full_vocab_logit_max_diff": 0.261169,
+        "kbit_fp32_vs_infer_bf16_six_op_prob_max_diff": 0.008611,
+        "kbit_fp32_vs_infer_bf16_full_action_arg_prob_max_diff": 0.014569,
+        "kbit_fp32_vs_infer_bf16_greedy_json_exact_match": "8/8",
+        "behavioral_consistent": true
+      }
+    }
+  }
+}

@@ -1,0 +1,483 @@
+{
+  "schema_version": "final_planning_ood_trajectory_audit_v1",
+  "s5b_pass_count": 21,
+  "s5b_win_ops_seq_dist": {
+    "Escalate -> Commit": 10,
+    "Escalate -> Escalate -> Commit": 8,
+    "Escalate -> Escalate -> Escalate": 2,
+    "Commit": 1
+  },
+  "s5b_loss_ops_seq_dist": {
+    "Escalate -> Escalate -> Escalate": 24,
+    "Merge -> Escalate -> Escalate": 5
+  },
+  "s5b_new_wins_over_S4_ops_seq": {
+    "Escalate -> Commit": 10,
+    "Escalate -> Escalate -> Commit": 8,
+    "Escalate -> Escalate -> Escalate": 2
+  },
+  "s5b_wins_where_single_B_Escalate_QTrue_failed_ops_seq": {
+    "Escalate -> Commit": 3,
+    "Escalate -> Escalate -> Commit": 3
+  },
+  "s4_all_ops_seq_dist": {
+    "Merge -> Merge -> Merge": 48,
+    "Merge -> Merge -> Commit": 1,
+    "Commit": 1
+  },
+  "vg_all_ops_seq_dist": {
+    "Escalate -> Merge -> Escalate": 41,
+    "Escalate -> Commit": 8,
+    "Commit": 1
+  },
+  "win_cases": [
+    {
+      "task_id": "bw_ood_6blk_01",
+      "ops_seq": [
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 1,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 0,
+      "rule_passed": 1,
+      "vg_passed": 1
+    },
+    {
+      "task_id": "bw_ood_7blk_02",
+      "ops_seq": [
+        "Escalate",
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 0,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 1,
+      "rule_passed": 0,
+      "vg_passed": 1
+    },
+    {
+      "task_id": "bw_ood_5blk_05",
+      "ops_seq": [
+        "Escalate",
+        "Escalate",
+        "Escalate"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 0,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 1,
+      "rule_passed": 1,
+      "vg_passed": 0
+    },
+    {
+      "task_id": "bw_ood_6blk_06",
+      "ops_seq": [
+        "Escalate",
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 0,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 1,
+      "rule_passed": 1,
+      "vg_passed": 1
+    },
+    {
+      "task_id": "bw_ood_5blk_10",
+      "ops_seq": [
+        "Escalate",
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 0,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 1,
+      "rule_passed": 1,
+      "vg_passed": 1
+    },
+    {
+      "task_id": "bw_ood_6blk_11",
+      "ops_seq": [
+        "Escalate",
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 0,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 0,
+      "rule_passed": 1,
+      "vg_passed": 1
+    },
+    {
+      "task_id": "bw_ood_5blk_15",
+      "ops_seq": [
+        "Escalate",
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 0,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 1,
+      "rule_passed": 1,
+      "vg_passed": 1
+    },
+    {
+      "task_id": "bw_ood_7blk_17",
+      "ops_seq": [
+        "Escalate",
+        "Escalate",
+        "Escalate"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 0,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 1,
+      "rule_passed": 0,
+      "vg_passed": 0
+    },
+    {
+      "task_id": "bw_ood_5blk_20",
+      "ops_seq": [
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 1,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 1,
+      "rule_passed": 1,
+      "vg_passed": 1
+    },
+    {
+      "task_id": "bw_ood_6blk_21",
+      "ops_seq": [
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 1,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 1,
+      "rule_passed": 0,
+      "vg_passed": 0
+    },
+    {
+      "task_id": "bw_ood_7blk_22",
+      "ops_seq": [
+        "Escalate",
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 0,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 0,
+      "rule_passed": 0,
+      "vg_passed": 0
+    },
+    {
+      "task_id": "bw_ood_5blk_25",
+      "ops_seq": [
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 1,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 1,
+      "rule_passed": 1,
+      "vg_passed": 1
+    },
+    {
+      "task_id": "bw_ood_6blk_26",
+      "ops_seq": [
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 1,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 1,
+      "rule_passed": 1,
+      "vg_passed": 1
+    },
+    {
+      "task_id": "bw_ood_5blk_30",
+      "ops_seq": [
+        "Escalate",
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 0,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 1,
+      "rule_passed": 1,
+      "vg_passed": 1
+    },
+    {
+      "task_id": "bw_ood_6blk_31",
+      "ops_seq": [
+        "Escalate",
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 0,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 0,
+      "rule_passed": 0,
+      "vg_passed": 0
+    },
+    {
+      "task_id": "bw_ood_5blk_35",
+      "ops_seq": [
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 1,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 0,
+      "rule_passed": 1,
+      "vg_passed": 1
+    },
+    {
+      "task_id": "bw_ood_6blk_36",
+      "ops_seq": [
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 1,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 1,
+      "rule_passed": 0,
+      "vg_passed": 0
+    },
+    {
+      "task_id": "bw_ood_5blk_40",
+      "ops_seq": [
+        "Commit"
+      ],
+      "c0_passed": 1,
+      "s4_passed": 1,
+      "s4_ops": [
+        "Commit"
+      ],
+      "s5b_static_passed": 1,
+      "s5b_static_ops": [
+        "Commit"
+      ],
+      "esc_qtrue_passed": 1,
+      "rule_passed": 1,
+      "vg_passed": 1
+    },
+    {
+      "task_id": "bw_ood_6blk_41",
+      "ops_seq": [
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 1,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 0,
+      "rule_passed": 0,
+      "vg_passed": 1
+    },
+    {
+      "task_id": "bw_ood_5blk_45",
+      "ops_seq": [
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 1,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 1,
+      "rule_passed": 0,
+      "vg_passed": 1
+    },
+    {
+      "task_id": "bw_ood_6blk_46",
+      "ops_seq": [
+        "Escalate",
+        "Commit"
+      ],
+      "c0_passed": 0,
+      "s4_passed": 0,
+      "s4_ops": [
+        "Merge",
+        "Merge",
+        "Merge"
+      ],
+      "s5b_static_passed": 1,
+      "s5b_static_ops": [
+        "Escalate"
+      ],
+      "esc_qtrue_passed": 1,
+      "rule_passed": 0,
+      "vg_passed": 1
+    }
+  ]
+}

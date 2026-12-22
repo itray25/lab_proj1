@@ -1,0 +1,26 @@
+{
+  "schema_version": "final_legacy_90_vs_450_exposure_audit_v1",
+  "legacy_manifest_path": "D:\\dasanshang\\proj\\edit_pilot\\vnext\\test_90_vnext_manifest.json",
+  "legacy_manifest_protocol_sha256": "28c5f3562373760e132ef924c4f067b12efeb7f3d375b7a7549a58f826e1af29",
+  "legacy_manifest_source_pool": "v3_clean_test_450_minus_test_150_mve (verified 0-exposure 300-task pool)",
+  "legacy90_count": 90,
+  "legacy450_loaded_count": 450,
+  "legacy90_present_in_450_count": 90,
+  "extra_unintended_tasks_count": 360,
+  "loading_discrepancy_cause": "t1_run_all_formal_tests.py called v31.dataset.load_split(env, 'test') for code/math/qa (150x3=450 full v3.1 test split) instead of filtering to the 90 pre-frozen IDs in test_90_vnext_manifest.json.",
+  "legacy90_overlap_check": {
+    "with_h4_train_1300": 0,
+    "with_s5_train_420": 0,
+    "with_h4_val_230": 0,
+    "with_h4_general_test_230": 0,
+    "with_h4_orch_test_150": 0
+  },
+  "extra360_exposure_check": {
+    "with_h4_train_1300": 0,
+    "with_s5_train_420": 0,
+    "with_h4_val_230": 0,
+    "with_h4_general_test_230": 110,
+    "with_h4_orch_test_150": 70,
+    "historical_v3_mve150_note": "Per test_90_vnext_manifest.json source_pool, 150 of the 360 extra tasks were used in legacy v3.1 test_150_mve diagnostics/selection, and the remaining 210 were unsampled v3_clean test tasks (check h4 overlaps above!)."
+  }
+}

@@ -1,0 +1,32 @@
+# Environment & Secrets
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Large Model Weights, Caches & Raw Traces
+models/
+checkpoints/
+provider_cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.pkl
+*.parquet
+*.jsonl
+tmp/
+output/
+runs/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

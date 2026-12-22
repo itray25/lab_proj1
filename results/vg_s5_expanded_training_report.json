@@ -1,0 +1,18 @@
+{
+  "schema_version": "vg_s5_expanded_training_report_v1",
+  "elapsed_sec": 23.06,
+  "selected_model_family": "O3+O2+V1_Numeric_LogisticRegression_TierA_Weighted",
+  "covered_stages": [
+    "initial_c0",
+    "mid_post_decompose",
+    "mid_post_fork",
+    "mid_post_merge"
+  ],
+  "uncovered_stage_fallback": "If any_v1_pass -> Commit(best_cid); else fallback to frozen S4_06b_v2 with legality guard.",
+  "train_v1_pass_c0_accuracy": 0.7889,
+  "n_total_train_tasks": 420,
+  "n_init_states": 420,
+  "n_mid_states": 420,
+  "feature_dim": 48,
+  "inference_latency_ms_est": 0.4
+}

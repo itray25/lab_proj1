@@ -1,0 +1,176 @@
+{
+  "schema_version": "final_rl_3_diff_states_forensic_v1",
+  "total_r1_states": 54,
+  "n_diff_states": 3,
+  "nondiff_breakdown": {
+    "all_actions_pass": 34,
+    "all_actions_fail": 17
+  },
+  "diff_states_detail": [
+    {
+      "state_id": "r1__lgp-test-6x5-8__initial_natural",
+      "task_id": "lgp-test-6x5-8",
+      "subdomain": "logic_csp",
+      "sampling_mode": "initial_natural",
+      "stage": "initial_c0",
+      "step_idx": 0,
+      "remaining_steps": 4,
+      "spread": 1.0,
+      "preferred_action": "Escalate_QTrue_V1 ({\"op\": \"Escalate\", \"args\": {\"quarantine\": true, \"use_v1\": true}}, q=1.0, passes=[1, 1])",
+      "dispreferred_action": "Commit ({\"op\": \"Commit\", \"args\": {\"cid\": \"c0\"}}, q=0.0, passes=[0, 0])",
+      "all_action_results": {
+        "Commit": {
+          "op": "Commit",
+          "args": {
+            "cid": "c0"
+          },
+          "canonical_json": "{\"op\": \"Commit\", \"args\": {\"cid\": \"c0\"}}",
+          "passes": [
+            0,
+            0
+          ],
+          "n_samples": 2,
+          "q_hat": 0.0
+        },
+        "Escalate_QTrue_V1": {
+          "op": "Escalate",
+          "args": {
+            "quarantine": true,
+            "use_v1": true
+          },
+          "canonical_json": "{\"op\": \"Escalate\", \"args\": {\"quarantine\": true, \"use_v1\": true}}",
+          "passes": [
+            1,
+            1
+          ],
+          "n_samples": 2,
+          "q_hat": 1.0
+        },
+        "Escalate_V1Repair": {
+          "op": "Escalate",
+          "args": {
+            "quarantine": false,
+            "use_v1": true
+          },
+          "canonical_json": "{\"op\": \"Escalate\", \"args\": {\"quarantine\": false, \"use_v1\": true}}",
+          "passes": [
+            1,
+            1
+          ],
+          "n_samples": 2,
+          "q_hat": 1.0
+        }
+      }
+    },
+    {
+      "state_id": "r1__lgp-test-6x4-39__mid_after_s5b_step1",
+      "task_id": "lgp-test-6x4-39",
+      "subdomain": "logic_csp",
+      "sampling_mode": "mid_after_s5b_step1",
+      "stage": "mid_post_escalate",
+      "step_idx": 1,
+      "remaining_steps": 3,
+      "spread": 1.0,
+      "preferred_action": "Escalate_QTrue_V1 ({\"op\": \"Escalate\", \"args\": {\"quarantine\": true, \"use_v1\": true}}, q=1.0, passes=[1, 1, 1])",
+      "dispreferred_action": "Commit ({\"op\": \"Commit\", \"args\": {\"cid\": \"c1\"}}, q=0.0, passes=[0, 0])",
+      "all_action_results": {
+        "Commit": {
+          "op": "Commit",
+          "args": {
+            "cid": "c1"
+          },
+          "canonical_json": "{\"op\": \"Commit\", \"args\": {\"cid\": \"c1\"}}",
+          "passes": [
+            0,
+            0
+          ],
+          "n_samples": 2,
+          "q_hat": 0.0
+        },
+        "Escalate_QTrue_V1": {
+          "op": "Escalate",
+          "args": {
+            "quarantine": true,
+            "use_v1": true
+          },
+          "canonical_json": "{\"op\": \"Escalate\", \"args\": {\"quarantine\": true, \"use_v1\": true}}",
+          "passes": [
+            1,
+            1,
+            1
+          ],
+          "n_samples": 3,
+          "q_hat": 1.0
+        },
+        "Merge": {
+          "op": "Merge",
+          "args": {},
+          "canonical_json": "{\"op\": \"Merge\", \"args\": {}}",
+          "passes": [
+            0,
+            1,
+            1
+          ],
+          "n_samples": 3,
+          "q_hat": 0.6667
+        }
+      }
+    },
+    {
+      "state_id": "r1__omni_960__initial_natural",
+      "task_id": "omni_960",
+      "subdomain": "math",
+      "sampling_mode": "initial_natural",
+      "stage": "initial_c0",
+      "step_idx": 0,
+      "remaining_steps": 4,
+      "spread": 1.0,
+      "preferred_action": "Commit ({\"op\": \"Commit\", \"args\": {\"cid\": \"c0\"}}, q=1.0, passes=[1, 1])",
+      "dispreferred_action": "Escalate_V1Repair ({\"op\": \"Escalate\", \"args\": {\"quarantine\": false, \"use_v1\": true}}, q=0.0, passes=[0, 0])",
+      "all_action_results": {
+        "Commit": {
+          "op": "Commit",
+          "args": {
+            "cid": "c0"
+          },
+          "canonical_json": "{\"op\": \"Commit\", \"args\": {\"cid\": \"c0\"}}",
+          "passes": [
+            1,
+            1
+          ],
+          "n_samples": 2,
+          "q_hat": 1.0
+        },
+        "Escalate_QTrue_V1": {
+          "op": "Escalate",
+          "args": {
+            "quarantine": true,
+            "use_v1": true
+          },
+          "canonical_json": "{\"op\": \"Escalate\", \"args\": {\"quarantine\": true, \"use_v1\": true}}",
+          "passes": [
+            1,
+            1
+          ],
+          "n_samples": 2,
+          "q_hat": 1.0
+        },
+        "Escalate_V1Repair": {
+          "op": "Escalate",
+          "args": {
+            "quarantine": false,
+            "use_v1": true
+          },
+          "canonical_json": "{\"op\": \"Escalate\", \"args\": {\"quarantine\": false, \"use_v1\": true}}",
+          "passes": [
+            0,
+            0
+          ],
+          "n_samples": 2,
+          "q_hat": 0.0
+        }
+      }
+    }
+  ],
+  "global_drift_mechanism": "All 24 optimizer steps in R2 sampled batches of 4 from ONLY these 3 differentiated states (each state repeated ~32 times!). Check whether all 3 preferred Escalate over Commit/Merge — if so, 100% of RL gradient updates pushed Escalate up across all 24 steps, overwhelming KL=0.02 and causing 97.6% global constant bias b=+2.11."
+}
